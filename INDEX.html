@@ -1,41 +1,137 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>João Guilherme | Portfolio</title>
-    <link rel="stylesheet" href="Styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>João Guilherme Dias | Portfólio</title>
+  <link rel="stylesheet" href="Styles.css">
 </head>
 <body>
-    <header>
-        <div class="container nav-container">
-            <a href="#topo">João Guilherme</a>
-        <nav>
-            <a href="#Sobre">Sobre mim</a>
-            <a href="#Projetos">Meus Projetos</a>
-            <a href="#Contato" class="nav-contato">Contato</a>
-        </nav>
-    </header>
+  <header class="topo">
+    <div class="container nav-container">
+      <a href="#sobre" class="logo">João Guilherme Dias</a>
+      <nav class="menu">
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato" class="btn-nav">Contato</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section id="sobre" class="hero">
+      <div class="container hero-container">
+        <div class="hero-texto">
+          <span class="subtitulo">ESTUDANTE DE TECNOLOGIA | DESENVOLVIMENTO WEB</span>
+          <h1>Criando interfaces funcionais, claras e responsivas.</h1>
+          <p>
+            Olá! Sou <strong>João Guilherme Dias</strong>, estudante de tecnologia focado nos
+            fundamentos do desenvolvimento web com <strong>HTML5</strong>, <strong>CSS3</strong> (Flexbox, Grid e layout mobile),
+            <strong>JavaScript</strong> e versionamento com <strong>Git | GitHub</strong>, unindo organização, lógica e prática constante.
+          </p>
+
+          <div class="hero-botoes">
+            <a href="#projetos" class="btn btn-azul">Ver projetos</a>
+            <a href="#contato" class="btn btn-claro">Entrar em contato</a>
+    </div>
+        <div class="hero-imagem">
+          <img src="Site-Image.jpg" alt="Foto de perfil do Dias">
         </div>
-    <main>
-        <section id="Sobre" class="Hero">
-            <div class="hero-container">
-                <div class="hero-texto">
-                    <span class="subtitulo">ESTUDANTE FRONT-END</span>
-                    <h1>Criando interfaces simples, intutivas e funcionais.</h1>
-                    <p>
-                    Olá meu nome é João Guilherme, sou estudante de desenvolvimento web focado nos alicerces fundamentais da internet: HTML5 e CSS3.
-                    </p>
-                    <div class="hero-botão">
-                     <a href="#projetos" class="btn azul">Ver projetos</a>
-                     <a href="contato" class="btn claro">Fala comigo</a>  
-                    </div>
-                    <div class="h-imagem">
-                        <img src="Site-Image.jpg" alt="Foto de Perfil">
-                    </div>
-                </div>
+      </div>
+    </section>
+    <section id="habilidades" class="secao">
+      <div class="container">
+        <span class="subtitulo">HABILIDADES | FERRAMENTAS</span>
+        <h2>Tecnologias e Conhecimentos</h2>
+        <ul class="lista-habilidades">
+          <li>HTML5 Semântico</li>
+          <li>CSS3, Flexbox e Grid</li>
+          <li>Layouts Responsivos (Mobile)</li>
+          <li>JavaScript Básico</li>
+          <li>Git | GitHub</li>
+        </ul>
+      </div>
+    </section>
+    <section id="projetos" class="secao secao-alt">
+      <div class="container">
+        <span class="subtitulo">PORTFÓLIO</span>
+        <h2>Projetos em Destaque</h2>
+        <p class="descricao-secao">
+          Trabalhos acadêmicos, páginas web e projetos práticos desenvolvidos com foco em estrutura, responsividade e organização.
+        </p>
+        <div class="grade-projetos">
+          <article class="card-projeto">
+            <span class="categoria">Front-end | Responsividade</span>
+            <h3>Portfólio Pessoal Responsivo</h3>
+            <p>
+              Página web adaptada para telas de celular e computador, com navegação estruturada, cartões de projetos e formulário interativo.
+            </p>
+            <div class="tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>Mobile</span>
             </div>
-        </section>
-    </main>       
+            <a href="https://github.com/Dias-coder/Portfolio.git" target="_blank" rel="noopener noreferrer" class="link-projeto">
+              Código GitHub 
+            </a>
+          </article>
+          <article class="card-projeto">
+            <span class="categoria">Sistemas e Organização</span>
+            <h3>Tela de login para site</h3>
+            <p>
+                Estudo breve de html para aprimorar conhecimentos
+            </p>
+            <div class="tags">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>Git</span>
+            </div>
+            <a href="https://github.com/Dias-coder/Login-site.git" target="_blank" rel="noopener noreferrer" class="link-projeto">
+              Código GitHub 
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section id="contato" class="secao">
+      <div class="container">
+        <span class="subtitulo">CONTATO</span>
+        <h2>Vamos conversar?</h2>
+        <div class="contato-grid">
+          <div class="contato-info">
+            <p>
+              Disponível para oportunidades de estágio, projetos acadêmicos ou troca de experiências na área de tecnologia.
+            </p>
+            <ul class="dados-contato">
+              <li><strong>E-mail:</strong> joaoguilhermediasrodrigues@gmail.com </li>
+              <li><strong>WhatsApp:</strong> 85 9 9845-4553</li>
+              <li><strong>Localização:</strong> Fortaleza, CE — Brasil</li>
+            </ul>
+            <div class="redes-sociais">
+              <a href="https://github.com/Dias-coder" target="_blank" rel="noopener noreferrer">GitHub</a>
+              <a href="https://www.linkedin.com/in/jo%C3%A3o-guilherme-dias-305499452/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+          </div>
+          <form class="form-contato">
+            <label for="nome">Seu Nome</label>
+            <input id="nome" type="text" placeholder="Ex.: Ana Silva" required>
+            <label for="email">E-mail</label>
+            <input id="email" type="email" placeholder="seu@email.com" required>
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" rows="4" placeholder="Olá! Gostaria de conversar sobre..." required></textarea>
+            <button type="submit" class="btn btn-azul">Enviar mensagem</button>
+            <p id="feedback-form" class="feedback-form"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer-conteudo">
+      <p><span id="ano-atual">2026</span> João Guilherme Dias. Todos os direitos reservados.</p>
+      <p>Feito com HTML5, CSS3 e JavaScript</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
